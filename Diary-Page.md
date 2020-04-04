@@ -1,3 +1,9 @@
+### 04/04/2020
+Added ability to called script the name of an organism as long as it is called with a db suffix for example:
+arabidopsis_thaliana+plants, organism_name+db_suffix.
+
+Added FTPlib to add functionality to search through a ftp server for a specific file.
+
 ### 03/04/2020
 Added new argparse functionality - positional arguments as well as optionals.
 
