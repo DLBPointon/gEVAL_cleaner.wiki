@@ -1,15 +1,23 @@
 ### 03/04/2020
 Added new argparse functionality - positional arguments as well as optionals.
+
 Added GitHub Actions for testing the code style as well as functionality of the script.
+
 Changed code style to comply with the majority of pycodestyle and pylint.
+
 Added wiki rather than a diary based on the README.md.
+
 Added badges from the GitHub Actions to show test passes and fails.
+
 Changes to the arguments passed to the seqclean script so that only .cdna.all.fa files are passed - stops spurious fails.
 
 ---- Above is work for a new version ----
+
 ### 05/02/2020
 Regex use has been corrected and now captured more data than previous - Issue #2
+
 README generation has been improved by including the url of the data used in the running of the script - Issue #3
+
 README.md updated.
 
 ### 04/02/2020
