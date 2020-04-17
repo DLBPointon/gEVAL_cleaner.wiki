@@ -1,3 +1,24 @@
+### 10 - 17/04/2020
+Use of nargs in argparse now allows for any number of data types as a work around of the all flag.
+
+This also caused various changes with in the script to address the use of a list as an arg rather than a raw string.
+
+Added a dedicated function for the handling of FTP, this removed some of the clutter in the main function and general code style.
+
+Removed redundant code used for all flag.
+
+Updated Actions to account for this change.
+
+Code style updates.
+
+The use of the nargs only applied to using the short FTP due to building the url.
+
+Updates to README.
+
+Updating the correct perl version for actions.
+
+
+
 ### 04/04/2020
 Added ability to called script the name of an organism as long as it is called with a db suffix for example:
 arabidopsis_thaliana+plants, organism_name+db_suffix.
