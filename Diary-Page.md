@@ -1,3 +1,27 @@
+### 18 - 23/04/2020
+Script is now working properly after failing during real world test. Issue was down to indentation as well as defining a variable of a series of variables before use:
+```
+test = value passed from argparse
+of = value passed from previous regex
+the = value passed from previous regex
+variables = a variable due to change every iterable of this block.
+inhere = file suffix
+eg. var = {test}{of}{the}{variables}{inhere}
+```
+
+Using var would hardcode the strings (a variable needed to change) to the initial value of 0, and as this block controlled the naming of the files this would cause every new file to overwrite the previous.
+
+Logging (previously option --debug) is now active at all times, the small inserts of:
+```
+if option.d:
+    logging.debug('message')
+```
+would have added much unnecessary code, especially when the logs will be cleared by --clean if required.
+
+Removed --time and --debug, time was an unnecessary addition and debug was referenced above.
+
+Changes have been made to the documentation in regards to all changes.
+
 ### 10 - 17/04/2020
 Use of nargs in argparse now allows for any number of data types as a work around of the all flag.
 
